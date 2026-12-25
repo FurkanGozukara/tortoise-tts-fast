@@ -1,3 +1,74 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Tortoise TTS Fast: Local Voice Cloning With a Windows Installer
+
+**Tortoise TTS Fast makes TorToiSe text to speech about 5 to 10 times faster. Clone a voice on your own PC with the SECourses Windows installer and a one hour video tutorial.**
+
+<a href="https://www.patreon.com/posts/90496485"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Tortoise TTS Fast: Windows Auto Installer for Voice Cloning"></a>
+<a href="https://furkangozukara.com/apps/tortoise-tts-fast-windows-auto-installer-for-voice-cloning/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=OiMRlqcgDL0"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Tortoise TTS Fast: Windows Auto Installer for Voice Cloning](https://www.patreon.com/posts/90496485)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [152334H/tortoise-tts-fast](https://github.com/152334H/tortoise-tts-fast)
+
+Tortoise TTS Fast is a project by 152334H that speeds up the TorToiSe text to speech model without changing the base models. It adds a KV cache, half precision and faster samplers, and it can load a voice that you fine-tuned.
+
+SECourses recorded the full voice cloning tutorial for it in May 2023 and made a Windows installer that builds its own Python environment. Both are kept for reference. For new projects SECourses maintains Ultimate TTS, which is in the related posts.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=OiMRlqcgDL0"><img src="https://img.youtube.com/vi/OiMRlqcgDL0/maxresdefault.jpg" width="100%" alt="The Voice in This Intro Is an AI Clone: Train Your Own Free on Your PC With Tortoise TTS (2023)"></a><br><a href="https://www.youtube.com/watch?v=OiMRlqcgDL0"><b>The Voice in This Intro Is an AI Clone: Train Your Own Free on Your PC With Tortoise TTS (2023)</b></a><br><a href="https://furkangozukara.com/videos/master-deep-voice-cloning-in-minutes-unleash-your-vocal-superpowers/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Tortoise TTS Fast: Windows Auto Installer for Voice Cloning](https://furkangozukara.com/apps/tortoise-tts-fast-windows-auto-installer-for-voice-cloning/): Tortoise TTS Fast (tortoise-tts-fast) Windows auto installer BAT script for free local voice cloning, from the Master Deep Voice Cloning tutorial.
+- [Best Local TTS Voice Cloning in 2026 With IndexTTS 2.5, OmniVoice and AuK](https://furkangozukara.com/guides/best-local-tts-voice-cloning/): Best local TTS voice cloning 2026 options compared, with IndexTTS 2.5, OmniVoice and AuK for cloning and training, RVC for conversion, and GPUs from 6 GB.
+- [Local ElevenLabs Alternative: Voice Cloning, TTS, Transcription and AI Music on Your Own GPU](https://furkangozukara.com/guides/elevenlabs-alternative-local-voice-cloning-tts/): Looking for an ElevenLabs alternative? Run voice cloning, offline text to speech, transcription, music and lip sync locally on your own GPU. Apps and speeds.
+- [AI Text to Speech (TTS), Voice Cloning & Speech to Text Tutorials](https://furkangozukara.com/playlists/tts-tutorials/): Generate natural speech from text and clone a voice from a short sample on your own PC.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**: Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090. ([guide](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/))
+- **[Tortoise TTS Voice Clone Tutorial Scripts for Dataset & Epoch Tests](https://www.patreon.com/posts/82712205)**: Tortoise TTS voice clone scripts from the tutorial: prepare speech text, compare checkpoints across epochs and remove clips above 12 seconds. ([guide](https://furkangozukara.com/apps/tortoise-tts-voice-clone-tutorial-scripts-for-dataset-epoch-tests/))
+- **[IndexTTS 2.5 Premium Guide: Voice Cloning, Training & Audiobooks](https://www.patreon.com/posts/168604730)**: IndexTTS 2.5 Premium guide to the SECourses voice cloning and generation app: long-form narration, LoRA/DoRA voice training, batches and low-VRAM setup. ([guide](https://furkangozukara.com/apps/indextts-2-5-premium-guide-voice-cloning-training-audiobooks/))
+
+## ❓ Questions and answers
+
+**Where do I get the Tortoise TTS Windows installer?**
+
+The batch files are on the [Tortoise TTS Fast post on Patreon](https://www.patreon.com/posts/90496485). You need Git and Python 3.10, and a folder path without spaces.
+
+**Can I train Tortoise TTS on my own voice?**
+
+Yes. The tutorial above shows the whole process, from preparing the audio to comparing the trained checkpoints.
+
+**Is there a newer voice cloning app than Tortoise?**
+
+Yes. SECourses now maintains [Ultimate TTS](https://www.patreon.com/posts/139297407) with IndexTTS 2.5 and OmniVoice.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # this repo is now maintenance only; please develop a fork || use the mrq repo if you have large features to submit
 
 ### Tutorial 15 May 2023
